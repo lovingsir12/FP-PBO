@@ -53,7 +53,7 @@ Di era digital yang serba cepat, tingkat stres di kalangan mahasiswa dan pekerja
 2. **Gravity System:** Permata di atas akan jatuh mengisi ruang kosong setelah pencocokan.  
 3. **Scoring & Combo:** Perhitungan skor eksponensial untuk *combo* beruntun.  
 4. **Level Objectives:** Target skor atau target menghancurkan warna tertentu.  
-5. **GUI Interaktif:** Tampilan visual menggunakan pustaka grafis (misalnya JavaFX atau Swing) yang responsif.  
+5. **GUI Interaktif:** Tampilan visual menggunakan pustaka grafis (misalnya Pygame) yang responsif.  
      
 5. Fitur Kecerdasan Artifisial (Opsional)
 
@@ -82,7 +82,7 @@ Di era digital yang serba cepat, tingkat stres di kalangan mahasiswa dan pekerja
 
 Proyek ini akan menerapkan prinsip OOP secara ketat:
 
-* **Encapsulation:** Semua atribut pernata dan papan bersifat private/protected.  
+* **Encapsulation:** Semua atribut permata dan papan bersifat private/protected.  
 * **Inheritance:** SpecialGem mewarisi sifat Gem.  
 * **Polymorphism:** Metode destroy() akan memiliki perilaku berbeda pada NormalGem (hanya hilang) dan BombGem (meledak area 3x3).
 
@@ -111,4 +111,4 @@ Mengingat proyek ini dikerjakan secara individu, seluruh tanggung jawab pengemba
 
 **Nama Kompetisi:** GEMASTIK (Pagelaran Mahasiswa Nasional Bidang Teknologi Informasi dan Komunikasi) **Divisi:** Pengembangan Perangkat Lunak atau Pengembangan Game (Game Development). **Penyelenggara:** Pusat Prestasi Nasional (Puspresnas) Kemendikbudristek.
 
-**Kesesuaian:** Gemastik adalah kompetisi TIK paling bergengsi bagi mahasiswa Indonesia. Kategori *Game Development* sangat sesuai dengan proyek "Gem Match\!". Kami akan menekankan pada aspek algoritma efisien dalam pencocokan pola dan kebersihan kode (*clean code*) sesuai prinsip OOP yang diajarkan di kelas. Target teknologi adalah Java (Desktop) atau C\# (jika menggunakan Unity), yang sesuai dengan kurikulum.
+**Kesesuaian:** Gemastik adalah kompetisi TIK paling bergengsi bagi mahasiswa Indonesia. Kategori *Game Development* sangat sesuai dengan proyek "Gem Match\!". Kami akan menekankan pada aspek algoritma efisien dalam pencocokan pola dan kebersihan kode (*clean code*) sesuai prinsip OOP yang diajarkan di kelas. Target teknologi adalah Python (Pygame), yang sesuai dengan kurikulum.

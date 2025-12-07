@@ -1,3 +1,7 @@
+"""
+Gem Match! - Main Entry Point
+Sets up the python path and initializes the Game Engine.
+"""
 import sys
 import os
 
